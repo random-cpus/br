@@ -1,15 +1,10 @@
-/**
- * Landing page PPC configuration.
- * Update BRAND_NAME and CTA_URL before deploying.
- */
 (() => {
   const LP_CONFIG = {
     BRAND_NAME: "MEGABR",
-    // Replace with your destination / tracking / WhatsApp / registration URL
     CTA_URL: "https://megatci1.megapari-035012.com/",
-    // Set true to forward PPC query parameters (gclid, fbclid, utm_*, etc.) to CTA links
     FORWARD_QUERY_PARAMS: true,
-    OPEN_IN_NEW_TAB: false
+    OPEN_IN_NEW_TAB: false,
+    NAV_BEACON_TIMEOUT_MS: 350
   };
 
   const brandNodes = document.querySelectorAll("[data-brand-name]");
@@ -38,7 +33,7 @@
         }
         targetUrl = parsed.toString();
       } catch {
-        // Keep raw CTA_URL if relative/custom scheme is used
+        // Fallback to raw CTA_URL when target is not a standard URL
       }
     }
 
@@ -48,5 +43,47 @@
       link.setAttribute("target", "_blank");
       link.setAttribute("rel", "noopener noreferrer");
     }
+
+    link.addEventListener("click", (event) => {
+      const isPlainLeftClick =
+        event.button === 0 &&
+        !event.metaKey &&
+        !event.ctrlKey &&
+        !event.shiftKey &&
+        !event.altKey &&
+        link.getAttribute("target") !== "_blank";
+
+      window.dataLayer = window.dataLayer || [];
+      const ctaLocation = link.dataset.ctaLocation || "cta";
+
+      if (!isPlainLeftClick) {
+        window.dataLayer.push({
+          event: "cta_click",
+          cta_location: ctaLocation,
+          cta_url: targetUrl
+        });
+        return;
+      }
+
+      event.preventDefault();
+      let navigated = false;
+      const navigate = () => {
+        if (navigated) return;
+        navigated = true;
+        window.location.assign(targetUrl);
+      };
+
+      const fallbackTimer = window.setTimeout(navigate, LP_CONFIG.NAV_BEACON_TIMEOUT_MS);
+      window.dataLayer.push({
+        event: "cta_click",
+        cta_location: ctaLocation,
+        cta_url: targetUrl,
+        eventCallback: () => {
+          window.clearTimeout(fallbackTimer);
+          navigate();
+        },
+        eventTimeout: LP_CONFIG.NAV_BEACON_TIMEOUT_MS
+      });
+    });
   }
 })();

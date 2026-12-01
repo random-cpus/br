@@ -1,29 +1,53 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N8RVQ8X5"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="MEGABR — Acesso imediato a futebol, basquete, tênis e grandes torneios ao vivo. Ativação rápida, Pix instantâneo e suporte 24 horas.">
   <title>MEGABR | Arena de Esportes ao Vivo e Acesso Imediato</title>
+  <meta name="description" content="MEGABR — Acesso imediato a futebol, basquete, tênis e grandes torneios ao vivo. Cadastro rápido, Pix instantâneo e suporte 24 horas em português.">
+  <link rel="canonical" href="https://www.megabrsports.com/">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.megabrsports.com/">
+  <link rel="alternate" hreflang="x-default" href="https://www.megabrsports.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="MEGABR">
+  <meta property="og:title" content="MEGABR | Arena de Esportes ao Vivo e Acesso Imediato">
+  <meta property="og:description" content="Futebol, basquete, tênis e os maiores campeonatos do mundo ao vivo. Cadastro em menos de 60 segundos e saques ágeis via Pix.">
+  <meta property="og:url" content="https://www.megabrsports.com/">
+  <meta property="og:image" content="https://www.megabrsports.com/images/hero-stadium.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="670">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MEGABR | Arena de Esportes ao Vivo e Acesso Imediato">
+  <meta name="twitter:description" content="Futebol, basquete, tênis e os maiores campeonatos do mundo ao vivo. Cadastro rápido e saques ágeis via Pix.">
+  <meta name="twitter:image" content="https://www.megabrsports.com/images/hero-stadium.jpg">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-N8RVQ8X5');</script>
+  <!-- End Google Tag Manager -->
   <link rel="stylesheet" href="style.css">
   <script defer src="config.js"></script>
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N8RVQ8X5" height="0" width="0" title="Google Tag Manager" hidden></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
   <a href="#main-content" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
 
   <header class="site-header">
     <div class="container nav-bar">
-      <a href="#main-content" class="logo">
-        <span data-brand-name>MEGABR</span><span class="visually-hidden"> Início</span>
+      <a href="/" class="logo">
+        <span data-brand-name>MEGABR</span><span class="visually-hidden"> — Página inicial</span>
       </a>
-      <a href="https://megatci1.megapari-035012.com/" class="btn btn-small" data-cta-link>Entrar Agora</a>
+      <a href="https://megatci1.megapari-035012.com/" class="btn btn-small" data-cta-link data-cta-location="header">Criar Conta</a>
     </div>
   </header>
 
@@ -40,18 +64,18 @@
 
       <p class="hero-subtitle">
         Futebol, basquete, tênis e os maiores campeonatos do mundo em uma plataforma rápida e segura.
-        Ativação imediata, mercados em tempo real e saques ágeis via Pix.
+        Cadastro rápido, mercados em tempo real e saques ágeis via Pix.
       </p>
 
       <div class="hero-actions">
-        <a href="https://megatci1.megapari-035012.com/" class="btn btn-primary" data-cta-link>
-          <span>Entrar Agora — Acesso Imediato</span>
+        <a href="https://megatci1.megapari-035012.com/" class="btn btn-primary" data-cta-link data-cta-location="hero">
+          <span>Cadastre-se — Acesso Imediato</span>
           <span aria-hidden="true">→</span>
         </a>
       </div>
 
       <ul class="trust-list" aria-label="Destaques da plataforma">
-        <li>Ativação em menos de 60s</li>
+        <li>Cadastro em menos de 60s</li>
         <li>Mercados ao Vivo 24h</li>
       </ul>
 
@@ -94,15 +118,29 @@
       </ul>
 
       <div class="hero-media">
-        <img
-          src="images/hero-stadium.jpg"
-          alt="Estádio de futebol iluminado à noite com gramado verde e refletores ligados"
-          width="1200"
-          height="670"
-          fetchpriority="high"
-          loading="eager"
-          class="hero-banner-img"
-        >
+        <picture>
+          <source
+            type="image/avif"
+            srcset="images/hero-stadium-480w.avif 480w, images/hero-stadium-800w.avif 800w, images/hero-stadium.avif 1200w"
+            sizes="(max-width: 600px) calc(100vw - 2.5rem), (max-width: 960px) calc(100vw - 2.5rem), 896px"
+          >
+          <source
+            type="image/webp"
+            srcset="images/hero-stadium-480w.webp 480w, images/hero-stadium-800w.webp 800w, images/hero-stadium.webp 1200w"
+            sizes="(max-width: 600px) calc(100vw - 2.5rem), (max-width: 960px) calc(100vw - 2.5rem), 896px"
+          >
+          <img
+            src="images/hero-stadium.jpg"
+            srcset="images/hero-stadium-480w.jpg 480w, images/hero-stadium-800w.jpg 800w, images/hero-stadium.jpg 1200w"
+            sizes="(max-width: 600px) calc(100vw - 2.5rem), (max-width: 960px) calc(100vw - 2.5rem), 896px"
+            alt="Estádio de futebol iluminado à noite com gramado verde e refletores ligados"
+            width="1200"
+            height="670"
+            fetchpriority="high"
+            loading="eager"
+            class="hero-banner-img"
+          >
+        </picture>
       </div>
     </section>
 
@@ -112,13 +150,27 @@
       <ul class="sports-gallery">
         <li class="sport-card">
           <div class="sport-card-media">
-            <img
-              src="images/sport-futebol.jpg"
-              alt="Bola de futebol sobre gramado molhado sob refletores de estádio à noite"
-              width="720"
-              height="538"
-              loading="lazy"
-            >
+            <picture>
+              <source
+                type="image/avif"
+                srcset="images/sport-futebol-400w.avif 400w, images/sport-futebol.avif 720w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 354px"
+              >
+              <source
+                type="image/webp"
+                srcset="images/sport-futebol-400w.webp 400w, images/sport-futebol.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 354px"
+              >
+              <img
+                src="images/sport-futebol.jpg"
+                srcset="images/sport-futebol-400w.jpg 400w, images/sport-futebol.jpg 720w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 354px"
+                alt="Bola de futebol sobre gramado molhado sob refletores de estádio à noite"
+                width="720"
+                height="538"
+                loading="lazy"
+              >
+            </picture>
           </div>
           <div class="sport-card-body">
             <h3>Futebol ao Vivo</h3>
@@ -128,13 +180,27 @@
 
         <li class="sport-card">
           <div class="sport-card-media">
-            <img
-              src="images/sport-basquete.jpg"
-              alt="Bola de basquete próxima à cesta e tabela de vidro em ginásio iluminado"
-              width="720"
-              height="538"
-              loading="lazy"
-            >
+            <picture>
+              <source
+                type="image/avif"
+                srcset="images/sport-basquete-400w.avif 400w, images/sport-basquete.avif 720w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 354px"
+              >
+              <source
+                type="image/webp"
+                srcset="images/sport-basquete-400w.webp 400w, images/sport-basquete.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 354px"
+              >
+              <img
+                src="images/sport-basquete.jpg"
+                srcset="images/sport-basquete-400w.jpg 400w, images/sport-basquete.jpg 720w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 354px"
+                alt="Bola de basquete próxima à cesta e tabela de vidro em ginásio iluminado"
+                width="720"
+                height="538"
+                loading="lazy"
+              >
+            </picture>
           </div>
           <div class="sport-card-body">
             <h3>Basquete &amp; NBA</h3>
@@ -144,13 +210,27 @@
 
         <li class="sport-card">
           <div class="sport-card-media">
-            <img
-              src="images/sport-tenis.jpg"
-              alt="Raquete e bola de tênis junto à rede em quadra iluminada à noite"
-              width="720"
-              height="538"
-              loading="lazy"
-            >
+            <picture>
+              <source
+                type="image/avif"
+                srcset="images/sport-tenis-400w.avif 400w, images/sport-tenis.avif 720w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 354px"
+              >
+              <source
+                type="image/webp"
+                srcset="images/sport-tenis-400w.webp 400w, images/sport-tenis.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 354px"
+              >
+              <img
+                src="images/sport-tenis.jpg"
+                srcset="images/sport-tenis-400w.jpg 400w, images/sport-tenis.jpg 720w"
+                sizes="(max-width: 600px) calc(100vw - 2.5rem), 354px"
+                alt="Raquete e bola de tênis junto à rede em quadra iluminada à noite"
+                width="720"
+                height="538"
+                loading="lazy"
+              >
+            </picture>
           </div>
           <div class="sport-card-body">
             <h3>Tênis &amp; Grand Slams</h3>
@@ -187,7 +267,6 @@
           <p>Acompanhe Brasileirão, Libertadores, Champions League, NBA e Grand Slams com cotações ao vivo.</p>
         </li>
 
-
         <li class="card">
           <span class="card-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -205,10 +284,10 @@
       <div class="cta-box">
         <h2 id="cta-heading" class="section-title">Pronto para Entrar em Campo?</h2>
         <p class="cta-subtitle">
-          Ative seu acesso em segundos e acompanhe os jogos ao vivo de hoje.
+          Crie sua conta em segundos e acompanhe os jogos ao vivo de hoje.
         </p>
-        <a href="https://megatci1.megapari-035012.com/" class="btn btn-primary" data-cta-link>
-          <span>Entrar Agora — Acesso Imediato</span>
+        <a href="https://megatci1.megapari-035012.com/" class="btn btn-primary" data-cta-link data-cta-location="bottom">
+          <span>Cadastre-se — Acesso Imediato</span>
           <span aria-hidden="true">→</span>
         </a>
       </div>
@@ -218,7 +297,18 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="logo footer-logo"><span data-brand-name>MEGABR</span></p>
-      <p class="responsible-note">18+ Proibido para menores · Jogue com responsabilidade · Termos e Condições aplicáveis</p>
+      <nav class="footer-legal-nav" aria-label="Links legais">
+        <ul>
+          <li><a href="/termos.html">Termos e Condições</a></li>
+          <li><a href="/privacidade.html">Política de Privacidade</a></li>
+          <li><a href="/jogo-responsavel.html">Jogo Responsável</a></li>
+        </ul>
+      </nav>
+      <p class="responsible-note">18+ Proibido para menores de 18 anos · Jogue com responsabilidade</p>
+      <p class="operator-note">
+        Este portal atua como página informativa e promocional de acesso ao operador parceiro. Verifique as regras, requisitos de elegibilidade e informações regulatórias aplicáveis diretamente na plataforma de destino antes de se cadastrar. Apoio gratuito:
+        <a href="https://jogadoresanonimos.com.br/" target="_blank" rel="noopener noreferrer">Jogadores Anônimos Brasil</a>.
+      </p>
       <p class="copyright">&copy; 2026 <span data-brand-name>MEGABR</span>. Todos os direitos reservados.</p>
     </div>
   </footer>
